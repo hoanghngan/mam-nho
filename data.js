@@ -5,15 +5,18 @@ const ALG={ca:'Cá',tom:'Tôm, hải sản có vỏ',trung:'Trứng',sua:'Sữa'
 const KIND={sang:'Bữa sáng',man:'Món mặn',canh:'Canh và rau',phu:'Bữa phụ'};
 const RECIPES=[
 ['s1','Cháo yến mạch thịt bằm bí đỏ','sang',20,'dam xo','','yến mạch,80,g;thịt nạc heo xay,120,g;bí đỏ,200,g;hành lá,2,nhánh;nước mắm,2,muỗng cà phê','Bí đỏ gọt vỏ, cắt hạt lựu nhỏ.|Xào thịt với chút dầu đến khi chín hết phần hồng.|Cho bí và 700 ml nước vào, nấu 8 phút tới khi bí mềm.|Thêm yến mạch, khuấy 4 phút cho sánh.|Nêm nước mắm, rắc hành lá.',''],
-['s2','Phở bò chín nhà nấu nhanh','sang',30,'dam sat','bo','bánh phở tươi,300,g;thịt bò nạm,200,g;hành tây,1,củ;gừng,1,nhánh;hoa hồi,2,cái;rau thơm,1,nắm;nước mắm,1,muỗng canh','Nướng sơ hành tây và gừng cho thơm.|Thái thịt mỏng, nấu với 1,2 lít nước, hành, gừng, hoa hồi khoảng 25 phút cho thịt chín mềm.|Nêm nước mắm, vớt bọt.|Trụng bánh phở, xếp thịt chín, chan nước đang sôi.|Rau thơm rửa kỹ rồi mới ăn kèm.','Chọn thịt chín, không ăn tái.'],
+['s2','Phở bò chín nhà nấu nhanh','sang',30,'dam sat','bo','bánh phở tươi,300,g;thịt bắp bò,200,g;hành tây,1,củ;gừng,1,nhánh;hoa hồi,2,cái;rau thơm,1,nắm;nước mắm,1,muỗng canh','Nướng sơ hành tây và gừng cho thơm.|Thái thịt mỏng, nấu với 1,2 lít nước, hành, gừng, hoa hồi khoảng 25 phút cho thịt chín mềm.|Nêm nước mắm, vớt bọt.|Trụng bánh phở, xếp thịt chín, chan nước đang sôi.|Rau thơm rửa kỹ rồi mới ăn kèm.','Chọn thịt chín, không ăn tái.'],
 ['s3','Bánh mì nguyên cám trứng chín và bơ','sang',12,'dam fol xo','trung mi','bánh mì nguyên cám,4,lát;trứng gà,2,quả;bơ sáp,1,quả;cà chua,1,quả;chanh,0.5,quả','Luộc trứng 10 phút cho lòng đỏ chín hẳn.|Nghiền bơ với chút chanh và tiêu.|Nướng bánh mì, phết bơ.|Xếp cà chua và trứng thái lát lên trên.',''],
 ['s4','Bún cá lóc nấu cà chua thì là','sang',35,'dam','ca','bún tươi,300,g;phi lê cá lóc,250,g;cà chua,3,quả;thì là,1,nắm;hành lá,3,nhánh;nước mắm,1,muỗng canh','Ướp cá với nước mắm và tiêu 10 phút.|Áp chảo cá mỗi mặt 3 phút.|Xào cà chua cho mềm, thêm 1 lít nước, đun sôi.|Thả cá vào nấu thêm 5 phút tới khi thịt cá trắng đục, dễ tách.|Thêm thì là, hành, chan lên bún.',''],
 ['s5','Xôi đậu xanh trứng cuộn','sang',40,'dam fol','trung','gạo nếp,150,g;đậu xanh không vỏ,80,g;trứng gà,2,quả;hành lá,2,nhánh','Ngâm nếp và đậu xanh từ tối hôm trước.|Trộn với chút muối, hấp 25 đến 30 phút cho mềm.|Đánh trứng với hành, tráng mỏng, lật mặt cho chín hẳn, cuộn lại.|Cắt trứng, ăn kèm xôi.','Xôi khá no, ăn một chén vừa là đủ.'],
 ['s6','Miến gà nấm hương','sang',35,'dam','','miến dong,100,g;đùi gà bỏ da,300,g;nấm hương khô,6,cái;cà rốt,1,củ;hành lá,3,nhánh;nước mắm,1,muỗng canh','Ngâm nấm 20 phút, rửa sạch.|Luộc gà với 1,2 lít nước khoảng 20 phút, chích thử thấy nước trong là chín.|Vớt gà, xé sợi. Cho nấm và cà rốt vào nồi nấu 5 phút.|Trụng miến, xếp gà, chan nước dùng.',''],
-['s7','Yến mạch sữa chuối hạt chia','sang',8,'ca xo','sua hat','yến mạch,80,g;sữa tươi tiệt trùng không đường,400,ml;chuối,2,quả;hạt chia,2,muỗng cà phê;óc chó,30,g','Đun yến mạch với sữa ở lửa nhỏ 5 phút, khuấy đều.|Tắt bếp, trộn hạt chia, để 2 phút cho nở.|Xếp chuối cắt lát và óc chó lên trên.',''],
+['s7','Yến mạch sữa chuối hạt chia','sang',8,'ca xo','sua hat','yến mạch,80,g;sữa tươi ít béo tiệt trùng không đường,400,ml;chuối,2,quả;hạt chia,2,muỗng cà phê;óc chó,30,g','Đun yến mạch với sữa ở lửa nhỏ 5 phút, khuấy đều.|Tắt bếp, trộn hạt chia, để 2 phút cho nở.|Xếp chuối cắt lát và óc chó lên trên.',''],
 ['s8','Bánh cuốn thịt nấm mộc nhĩ','sang',40,'dam','','bánh tráng mỏng,10,cái;thịt nạc heo xay,150,g;mộc nhĩ,10,g;hành tây,0.5,củ;rau thơm,1,nắm;nước mắm,1,muỗng canh','Ngâm mộc nhĩ, băm nhỏ. Xào chín với thịt và hành tây.|Nhúng nhanh bánh tráng qua nước ấm cho mềm.|Cuốn nhân, xếp vào xửng, hấp 4 phút.|Ăn với nước mắm pha loãng và rau thơm rửa kỹ.','Bản làm nhanh bằng bánh tráng, không cần tráng bột.'],
 ['s9','Cháo cá basa cà rốt','sang',35,'dam','ca','gạo,80,g;phi lê cá basa,200,g;cà rốt,1,củ;gừng,1,nhánh;hành lá,3,nhánh','Nấu gạo với 1,2 lít nước khoảng 25 phút cho nhừ.|Hấp cá với gừng 10 phút tới khi chín hẳn, gỡ xương.|Cho cà rốt bào vào cháo nấu 5 phút.|Thêm cá, nêm vừa ăn, rắc hành.','Dễ ăn khi mệt hoặc đầy bụng.'],
 ['s10','Bún thịt nạc nướng rau sống rửa kỹ','sang',35,'dam xo','hat','bún tươi,300,g;thịt nạc vai heo,250,g;xà lách,1,cây;dưa leo,1,quả;đậu phộng rang,20,g;sả,1,cây;nước mắm,2,muỗng canh','Ướp thịt với sả băm và nước mắm 15 phút.|Nướng hoặc áp chảo đến khi chín hết bên trong.|Rửa rau từng lá dưới vòi nước chảy.|Xếp bún, rau, thịt, rắc đậu phộng, chan nước mắm pha loãng.','Bụng yếu thì trụng rau qua nước sôi.'],
+['s11','Cháo gạo lứt gà nấm','sang',45,'dam xo','','gạo lứt,80,g;ức gà,150,g;nấm rơm,100,g;cà rốt,1,củ;hành lá,2,nhánh','Ngâm gạo lứt từ tối hôm trước.|Nấu gạo với 1,2 lít nước khoảng 35 phút cho nhừ.|Luộc gà trong nồi cháo 15 phút tới khi chín hết hồng, vớt ra xé sợi.|Cho nấm và cà rốt vào nấu 6 phút, thêm gà, nêm nhạt, rắc hành.','Nấu sẵn buổi tối, sáng hâm sôi lại.'],
+['s12','Khoai lang, trứng luộc và sữa ít béo','sang',25,'dam ca xo','trung sua','khoai lang,300,g;trứng gà,2,quả;sữa tươi ít béo tiệt trùng không đường,400,ml','Rửa sạch khoai, hấp 20 phút tới khi mềm.|Luộc trứng 10 phút cho lòng đỏ chín hẳn.|Ăn kèm mỗi người một ly sữa.',''],
+['s13','Bún gạo lứt gà xé rau cải','sang',30,'dam xo fol','','bún gạo lứt khô,120,g;ức gà,200,g;cải xanh,200,g;gừng,1,nhánh;nước mắm,1,muỗng canh','Luộc gà với 1,2 lít nước và gừng 18 phút, tới khi chín hết hồng.|Vớt gà, xé sợi.|Luộc bún theo hướng dẫn trên gói.|Cho cải vào nước dùng nấu 3 phút, nêm nhạt, chan lên bún và gà.',''],
 
 ['m1','Cá hồi áp chảo sốt chanh','man',20,'dam o3','ca','phi lê cá hồi,300,g;chanh,1,quả;tỏi,2,tép;dầu ô liu,1,muỗng canh','Thấm khô cá, rắc chút muối tiêu.|Áp chảo mặt da 5 phút, lật thêm 4 phút.|Kiểm tra giữa miếng cá: thịt đục màu, tách lớp dễ là chín.|Phi tỏi, vắt chanh, rưới lên cá.','Cá béo: tối đa 2 phần mỗi tuần.'],
 ['m2','Thịt bò xào bông cải xanh','man',20,'dam sat fol','bo','thịt bò thăn,250,g;bông cải xanh,300,g;tỏi,3,tép;nước mắm,1,muỗng canh','Thái bò mỏng, ướp tỏi và nước mắm 10 phút.|Chần bông cải 1 phút.|Xào bò lửa lớn đến khi chín hết màu đỏ.|Cho bông cải vào đảo 2 phút.','Vitamin C trong bông cải giúp hấp thu sắt.'],
@@ -29,6 +32,8 @@ const RECIPES=[
 ['m12','Đậu hũ sốt nấm','man',25,'dam ca','nanh','đậu hũ,350,g;nấm đùi gà,200,g;hành lá,3,nhánh;tỏi,2,tép;nước tương,1,muỗng canh','Áp chảo đậu hũ cho vàng nhẹ.|Xào nấm với tỏi tới khi chín mềm.|Thêm nước tương và nửa chén nước.|Cho đậu hũ vào rim 5 phút, rắc hành.','Nước tương thường có lúa mì, kiểm tra nhãn nếu bạn dị ứng.'],
 ['m13','Cá basa kho nghệ','man',30,'dam','ca','cá basa cắt khoanh,350,g;nghệ tươi,1,nhánh;hành tím,2,củ;nước mắm,1,muỗng canh','Giã nghệ với hành tím, ướp cá 15 phút.|Áp chảo cá sơ hai mặt.|Thêm nước xâm xấp, kho nhỏ lửa 15 phút.|Nêm lại cho nhạt vừa.','Dùng nghệ như gia vị nấu ăn, không uống tinh nghệ liều cao.'],
 ['m14','Thịt bằm xào đậu que','man',20,'dam fol xo','','thịt nạc heo xay,220,g;đậu que,300,g;tỏi,3,tép;nước mắm,1,muỗng canh','Cắt đậu que khúc ngắn, luộc 4 phút.|Phi tỏi, xào thịt tơi và chín hẳn.|Cho đậu que vào đảo 4 phút.|Nêm nước mắm.','Đậu que phải nấu chín kỹ.'],
+['m15','Ức gà xào bông cải nấm','man',25,'dam fol xo','','ức gà,250,g;bông cải xanh,250,g;nấm đùi gà,100,g;tỏi,2,tép;nước mắm,2,muỗng cà phê','Thái gà mỏng, ướp tỏi và nước mắm 10 phút.|Chần bông cải 1 phút.|Xào gà 6 phút tới khi chín hết hồng.|Cho nấm và bông cải vào đảo 4 phút.',''],
+['m16','Đậu trắng hầm cà chua thịt nạc','man',60,'dam fol xo','','đậu trắng khô,120,g;thịt nạc heo xay,150,g;cà chua,3,quả;hành tây,1,củ','Ngâm đậu qua đêm, đổ bỏ nước ngâm.|Luộc sôi mạnh 10 phút, hạ lửa nấu 35 phút tới khi mềm.|Xào hành tây, thịt chín hẳn, thêm cà chua đảo mềm.|Cho đậu vào hầm 10 phút, nêm nhạt.','Đậu phải nấu chín mềm.'],
 
 ['c1','Canh cải bó xôi thịt bằm','canh',15,'fol sat','','cải bó xôi,300,g;thịt nạc heo xay,80,g;hành tím,1,củ','Phi hành, xào thịt chín.|Thêm 800 ml nước, đun sôi, vớt bọt.|Cho rau vào nấu 2 phút rồi tắt bếp.','Nấu rau vừa chín để giữ folate.'],
 ['c2','Canh bí đỏ đậu phộng','canh',25,'xo','hat','bí đỏ,350,g;đậu phộng,40,g;hành lá,2,nhánh','Ngâm và giã sơ đậu phộng.|Nấu đậu với 900 ml nước 10 phút.|Cho bí vào nấu 10 phút cho mềm.|Nêm, rắc hành.',''],
@@ -36,7 +41,7 @@ const RECIPES=[
 ['c4','Canh cải xanh nấu gừng cá lóc','canh',25,'fol dam','ca','cải bẹ xanh,300,g;phi lê cá lóc,120,g;gừng,1,nhánh','Đun sôi 900 ml nước với gừng.|Thả cá vào nấu 6 phút cho chín.|Cho cải vào nấu 3 phút.|Nêm nhạt.',''],
 ['c5','Súp lơ và cà rốt luộc chấm mè','canh',15,'fol xo','hat','bông cải xanh,250,g;cà rốt,1,củ;mè rang,1,muỗng canh','Cắt rau miếng vừa ăn.|Luộc cà rốt 4 phút, thêm bông cải 2 phút.|Vớt ra, chấm mè rang với chút muối.',''],
 ['c6','Canh chua rau củ nấm','canh',25,'xo','','cà chua,2,quả;thơm,150,g;đậu bắp,100,g;nấm rơm,150,g;me chín,1,muỗng canh','Dầm me với nước ấm, lọc lấy nước.|Nấu cà chua, thơm với 900 ml nước 8 phút.|Thêm nấm và đậu bắp nấu 6 phút.|Nêm nước me cho vừa chua.','Thơm nấu chín, lượng món ăn bình thường.'],
-['c7','Rau muống xào tỏi','canh',10,'sat xo','','rau muống,400,g;tỏi,4,tép;dầu ăn,1,muỗng canh','Nhặt rửa rau thật kỹ, chần nhanh nước sôi.|Phi tỏi thơm.|Xào lửa lớn 3 phút, nêm nhạt.',''],
+['c7','Rau muống xào tỏi','canh',10,'sat xo','','rau muống,400,g;tỏi,4,tép;dầu hạt cải,1,muỗng canh','Nhặt rửa rau thật kỹ, chần nhanh nước sôi.|Phi tỏi thơm.|Xào lửa lớn 3 phút, nêm nhạt.',''],
 ['c8','Canh rong biển đậu hũ','canh',15,'ca dam','nanh','rong biển khô,8,g;đậu hũ,200,g;hành lá,2,nhánh','Ngâm rong biển 10 phút, rửa vài lần nước.|Đun sôi 800 ml nước, cho đậu hũ vào 3 phút.|Thêm rong biển nấu 3 phút, rắc hành.','Rong biển giàu i-ốt: ăn khoảng 1 lần mỗi tuần. Có bệnh tuyến giáp thì hỏi bác sĩ, có thể đổi món.'],
 ['c9','Canh khoai mỡ tôm bằm','canh',25,'dam xo','tom','khoai mỡ,300,g;tôm tươi,100,g;rau om,1,nắm','Nạo hoặc bào nhuyễn khoai, đeo găng tay cho khỏi ngứa.|Xào tôm bằm chín, thêm 900 ml nước, đun sôi.|Cho khoai vào khuấy, nấu 10 phút.|Rắc rau om rửa kỹ.',''],
 ['c10','Măng tây xào nấm','canh',15,'fol xo','','măng tây,250,g;nấm đùi gà,150,g;tỏi,2,tép;dầu ô liu,1,muỗng canh','Bỏ gốc già, cắt khúc măng tây.|Xào nấm với tỏi 4 phút.|Cho măng tây vào đảo 4 phút, nêm nhạt.',''],
@@ -44,12 +49,22 @@ const RECIPES=[
 ['p1','Sữa chua trái cây','phu',5,'ca','sua','sữa chua không đường,2,hộp;chuối,1,quả;dâu tây,100,g','Rửa dâu thật kỹ.|Cắt trái cây, trộn với sữa chua tiệt trùng.',''],
 ['p2','Đậu nành lông luộc','phu',10,'dam fol xo','nanh','đậu nành lông,300,g','Luộc với chút muối 6 đến 8 phút cho chín.|Để ráo, bóc vỏ ăn.',''],
 ['p3','Cam và một nắm hạt','phu',3,'fol xo','hat','cam,2,quả;hạnh nhân,40,g','Bóc cam ăn cả múi để có chất xơ.|Ăn kèm một nắm nhỏ hạt không muối.',''],
-['p4','Sinh tố bơ sữa','phu',6,'ca fol','sua','bơ sáp,1,quả;sữa tươi tiệt trùng không đường,350,ml','Lấy thịt bơ, xay với sữa cho mịn.|Uống ngay, hạn chế thêm đường.',''],
+['p4','Sinh tố bơ sữa','phu',6,'ca fol','sua','bơ sáp,1,quả;sữa tươi ít béo tiệt trùng không đường,350,ml','Lấy thịt bơ, xay với sữa cho mịn.|Uống ngay, hạn chế thêm đường.',''],
 ['p5','Khoai lang hấp','phu',25,'xo','','khoai lang,300,g','Rửa sạch, để nguyên vỏ.|Hấp 20 phút tới khi đâm đũa xuyên qua.',''],
 ['p6','Bắp luộc và sữa đậu nành','phu',25,'xo dam','nanh','bắp,2,trái;sữa đậu nành,400,ml','Luộc bắp 20 phút.|Dùng sữa đậu nành ít đường, loại có bổ sung canxi càng tốt.',''],
 ['p7','Chè đậu đỏ ít đường','phu',60,'fol sat xo','','đậu đỏ,100,g;đường,1,muỗng canh','Ngâm đậu qua đêm, đổ bỏ nước ngâm.|Nấu với 800 ml nước khoảng 50 phút cho mềm.|Thêm đường sau cùng, cho rất ít.',''],
 ['p8','Táo và phô mai cứng','phu',3,'ca xo','sua','táo,2,quả;phô mai cheddar tiệt trùng,50,g','Rửa táo, cắt miếng.|Ăn kèm phô mai cứng làm từ sữa tiệt trùng.','']
 ].map(r=>({id:r[0],name:r[1],kind:r[2],min:r[3],nut:r[4].split(' '),al:r[5]?r[5].split(' '):[],ing:r[6].split(';').map(x=>{const p=x.split(',');return{n:p[0],q:+p[1],u:p[2]}}),steps:r[7].split('|'),note:r[8]}));
+
+// Thực đơn xoay 14 ngày, xếp theo BANG: mỗi tuần 2 bữa cá (1 cá béo), rong biển 1 lần, đa số bữa sáng là tinh bột nguyên hạt
+const PLAN={
+sang:'s1 s3 s11 s2 s7 s12 s13 s1 s12 s3 s10 s7 s11 s6',
+trua:'m1 m4 m2 m7 m11 m10 m15 m8 m4 m2 m13 m11 m10 m15',
+toi:'m14 m12 m6 m3 m5 m9 m16 m14 m12 m6 m3 m5 m9 m16',
+truac:'c1 c7 c6 c3 c1 c5 c10 c1 c7 c6 c3 c1 c5 c10',
+toic:'c2 c5 c10 c7 c8 c2 c9 c2 c5 c10 c7 c8 c2 c9'
+};
+for(const k in PLAN)PLAN[k]=PLAN[k].split(' ');
 
 // Đường dẫn đọc thêm
 const SRC={
