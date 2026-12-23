@@ -1,6 +1,6 @@
 # Mầm Nhỏ
 
-Sổ tay IVF: thực đơn, lịch thuốc, việc cần làm, nhật ký. Trang tĩnh, không cần bước build.
+Sổ tay IVF: thực đơn, lịch thuốc, việc cần làm, chi tiêu, nhật ký. Trang tĩnh, không cần bước build.
 
 Dữ liệu người dùng lưu trong trình duyệt (localStorage). Nếu bật đồng bộ, dữ liệu được chép vào kho riêng tư `mam-nho-so` của người dùng bằng mã họ tự tạo. Không có dữ liệu nào trong kho này.
 
