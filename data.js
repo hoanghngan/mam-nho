@@ -73,6 +73,19 @@ vin:['Vinmec: Thai nhi theo tuần','https://www.vinmec.com/vie/bai-viet/qua-tri
 acog:['ACOG: Cách tính ngày dự sinh','https://www.acog.org/-/media/project/acog/acogorg/clinical/files/committee-opinion/articles/2017/05/methods-for-estimating-the-due-date.pdf']
 };
 
+// Bảng dinh dưỡng chuẩn bị mang thai: [nhóm, nên, hạn chế hoặc tránh]
+const BANG=[
+['Tinh bột','Gạo lứt, khoai lang, yến mạch, các loại đậu, bánh mì nguyên cám','Nhiều cơm trắng, bánh mì trắng, bánh ngọt, nước ngọt, trà sữa'],
+['Chất đạm','Cá, ức gà bỏ da, thịt nạc, trứng chín, đậu phụ, đậu đỗ','Ba chỉ, da gà, xúc xích, thịt nguội'],
+['Chất béo','Dầu ô liu, dầu hạt cải, óc chó, hạnh nhân, cá béo','Đồ chiên, mì gói, pizza, bơ thực vật, nhiều dầu dừa hoặc dầu cọ'],
+['Cá, khoảng 2 bữa mỗi tuần','Cá hồi, cá trích, cá nục, nấu chín','Cá lớn nhiều thủy ngân: cá mập, cá kiếm, cá thu lớn, cá ngừ đại dương'],
+['Rau, trái cây, chất xơ','Rau xanh, bông cải, chuối, táo, lê; ăn nguyên quả','Uống nước ép thay cho trái cây'],
+['Canxi','Sữa ít béo, sữa chua, đậu phụ','Sữa chưa tiệt trùng'],
+['Đồ uống','Nước lọc, sữa, sữa đậu nành ít đường','Rượu bia; caffeine quá 200 mg mỗi ngày'],
+['An toàn','Ăn chín, uống sôi, rửa kỹ rau và trái cây','Nem chua, tré, thịt tái, gỏi cá, trứng sống, gan'],
+['Thuốc bổ','Axit folic 400 mcg mỗi ngày là mức phổ biến; vitamin D, sắt, canxi, omega-3 thì hỏi bác sĩ','Vitamin A dạng retinol, dầu gan cá, tự uống liều cao']
+];
+
 // Mỗi giai đoạn: tên, dinh dưỡng, việc gợi ý, mẹo xoay vòng theo ngày
 const PHASES={
 prep:{name:'Chuẩn bị',eat:{h:'Xây nền khỏe trước chu kỳ',do:['Ăn kiểu Địa Trung Hải: nhiều rau, đậu, cá, ngũ cốc nguyên hạt, dầu ô liu','Axit folic 400 mcg mỗi ngày là mức phổ biến; hỏi bác sĩ liều của riêng bạn','Đạm ở mỗi bữa: cá, trứng chín, thịt nạc, đậu'],no:['Rượu bia và thuốc lá, cả hai vợ chồng','Caffeine: giữ dưới 200 mg mỗi ngày','Nước ngọt, đồ chiên, đồ ăn nhanh']},
