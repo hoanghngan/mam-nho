@@ -41,3 +41,4 @@ dialog{border:0;border-radius:28px;padding:0;width:min(540px,calc(100vw - 24px))
 @media(max-width:380px){#tabs a{font-size:12px}}
 .lo .chk{align-items:flex-start;padding:6px 0}.lo .cur .chk span{font-weight:700}.lo+.note{margin:8px 0}.card .row{margin-top:10px}
 .bang{margin:10px 0}.bang div{display:grid;grid-template-columns:1fr 1fr;gap:6px;padding:12px 0;border-top:2px dashed #4a253033}.bang dt{grid-column:1/-1;font-weight:700;font-size:18px}.bang dd{margin:0;padding:10px;border-radius:14px;background:#dcefd9}.bang .ko{background:var(--pink)}.bang dd b{display:block;font-size:14px}
+.need{background:var(--yel);border-radius:16px;padding:12px 14px;margin:8px 0 14px}.need span{display:flex;justify-content:space-between;gap:12px;padding:3px 0;font-size:15px}.need span b{white-space:nowrap}
