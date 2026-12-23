@@ -8,3 +8,5 @@ Dữ liệu người dùng lưu trong trình duyệt (localStorage). Nếu bật
 - `app.js`: chức năng
 - `sync.js`: đồng bộ giữa các máy
 - `style.css`: giao diện
+
+Dưỡng chất tính từ USDA National Nutrient Database for Standard Reference, bản 28 (thuộc phạm vi công cộng).

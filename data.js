@@ -53,12 +53,26 @@ const RECIPES=[
 ['p5','Khoai lang hấp','phu',25,'xo','','khoai lang,300,g','Rửa sạch, để nguyên vỏ.|Hấp 20 phút tới khi đâm đũa xuyên qua.',''],
 ['p6','Bắp luộc và sữa đậu nành','phu',25,'xo dam','nanh','bắp,2,trái;sữa đậu nành,400,ml','Luộc bắp 20 phút.|Dùng sữa đậu nành ít đường, loại có bổ sung canxi càng tốt.',''],
 ['p7','Chè đậu đỏ ít đường','phu',60,'fol sat xo','','đậu đỏ,100,g;đường,1,muỗng canh','Ngâm đậu qua đêm, đổ bỏ nước ngâm.|Nấu với 800 ml nước khoảng 50 phút cho mềm.|Thêm đường sau cùng, cho rất ít.',''],
-['p8','Táo và phô mai cứng','phu',3,'ca xo','sua','táo,2,quả;phô mai cheddar tiệt trùng,50,g','Rửa táo, cắt miếng.|Ăn kèm phô mai cứng làm từ sữa tiệt trùng.','']
+['p8','Táo và phô mai cứng','phu',3,'ca xo','sua','táo,2,quả;phô mai cheddar tiệt trùng,50,g','Rửa táo, cắt miếng.|Ăn kèm phô mai cứng làm từ sữa tiệt trùng.',''],
+['p9','Sữa ít béo và ổi','phu',5,'ca xo','sua','sữa tươi ít béo tiệt trùng không đường,400,ml;ổi,380,g','Rửa trái cây thật kỹ, gọt vỏ rồi mới cắt.|Ăn cả ruột nếu bụng chịu được, uống kèm một ly sữa.',''],
+['p10','Cam và óc chó','phu',3,'fol xo','hat','cam,2,quả;óc chó,40,g','Bóc cam ăn cả múi để có chất xơ.|Ăn kèm một nắm nhỏ óc chó không muối.',''],
+['p11','Ổi chín tới','phu',5,'xo','','ổi,380,g','Rửa trái cây thật kỹ, gọt vỏ rồi mới cắt.',''],
+['p12','Sữa ít béo và cam','phu',3,'ca fol','sua','sữa tươi ít béo tiệt trùng không đường,400,ml;cam,2,quả','Bóc cam ăn cả múi.|Uống kèm một ly sữa.',''],
+['p13','Sữa ít béo và đu đủ chín','phu',5,'ca fol','sua','sữa tươi ít béo tiệt trùng không đường,400,ml;đu đủ chín,480,g','Chọn đu đủ chín hẳn, rửa kỹ, gọt vỏ, bỏ hạt.|Ăn kèm một ly sữa.',''],
+['p14','Sữa, chuối và hạnh nhân','phu',3,'ca xo','sua hat','sữa tươi ít béo tiệt trùng không đường,400,ml;chuối,2,quả;hạnh nhân,40,g','Ăn chuối và một nắm nhỏ hạnh nhân không muối, uống kèm ly sữa.',''],
+['p15','Sữa chua và hạnh nhân','phu',2,'ca xo','sua hat','sữa chua không đường,2,hộp;hạnh nhân,40,g','Rắc hạnh nhân không muối lên sữa chua tiệt trùng.',''],
+['p16','Sữa chua và chuối','phu',3,'ca xo','sua','sữa chua không đường,2,hộp;chuối,2,quả','Cắt chuối, trộn với sữa chua tiệt trùng.',''],
+['p17','Sữa ít béo và khoai lang hấp','phu',25,'ca xo','sua','sữa tươi ít béo tiệt trùng không đường,400,ml;khoai lang,300,g','Rửa sạch khoai, để nguyên vỏ, hấp 20 phút.|Uống kèm một ly sữa.',''],
+['p18','Sữa chua và óc chó','phu',2,'ca','sua hat','sữa chua không đường,2,hộp;óc chó,40,g','Bẻ nhỏ óc chó, rắc lên sữa chua tiệt trùng.',''],
+['p19','Sữa chua và ổi','phu',5,'ca xo','sua','sữa chua không đường,2,hộp;ổi,380,g','Rửa trái cây thật kỹ, gọt vỏ rồi mới cắt.|Ăn kèm sữa chua tiệt trùng.','']
 ].map(r=>({id:r[0],name:r[1],kind:r[2],min:r[3],nut:r[4].split(' '),al:r[5]?r[5].split(' '):[],ing:r[6].split(';').map(x=>{const p=x.split(',');return{n:p[0],q:+p[1],u:p[2]}}),steps:r[7].split('|'),note:r[8]}));
 
 // Dưỡng chất trong 100 g ăn được, lấy từ USDA SR28 (phạm vi công cộng); món không có trong bảng dùng loại gần nhất.
 // tên: [[kcal, đạm g, bột đường g, béo g, xơ g, canxi mg, sắt mg, folate mcg, EPA+DHA mg], phần ăn được, {đơn vị: gram}]
 const DC={
+ "ổi":[[68,2.6,14.3,1,5.4,18,0.26,49,0],0.79,{}],
+ "đu đủ chín":[[43,0.5,10.8,0.3,1.7,20,0.25,37,0],0.62,{}],
+ "dầu ăn":[[884,0,0,100,0,0,0,0,0],1,{}],
  "yến mạch":[[379,13.2,67.7,6.5,10.1,52,4.25,32,0],1,{}],
  "thịt nạc heo xay":[[134,21.2,0,4.9,0,13,0.82,2,0],1,{}],
  "bí đỏ":[[26,1,6.5,0.1,0.5,21,0.8,16,0],1,{}],
@@ -150,13 +164,15 @@ const DC={
 // Mức tham khảo mỗi ngày cho nữ 19 đến 50 tuổi: [vị trí trong DC, tên, đơn vị, mức]
 const MUC=[[1,'Đạm','g',50],[4,'Chất xơ','g',25],[5,'Canxi','mg',1000],[6,'Sắt','mg',18],[7,'Folate','mcg',400]];
 
-// Thực đơn xoay 14 ngày, xếp theo BANG: mỗi tuần 2 bữa cá (1 cá béo), rong biển 1 lần, đa số bữa sáng là tinh bột nguyên hạt
+// Thực đơn cố định theo thứ, viết theo thứ tự T5 T6 T7 CN T2 T3 T4 (ngày 0 của lịch máy là thứ năm)
 const PLAN={
-sang:'s1 s3 s11 s2 s7 s12 s13 s1 s12 s3 s10 s7 s11 s6',
-trua:'m1 m4 m2 m7 m11 m10 m15 m8 m4 m2 m13 m11 m10 m15',
-toi:'m14 m12 m6 m3 m5 m9 m16 m14 m12 m6 m3 m5 m9 m16',
-truac:'c1 c7 c6 c3 c1 c5 c10 c1 c7 c6 c3 c1 c5 c10',
-toic:'c2 c5 c10 c7 c8 c2 c9 c2 c5 c10 c7 c8 c2 c9'
+sang:'s3 s13 s11 s2 s1 s12 s7',
+phus:'p12 p13 p14 p9 p9 p10 p11',
+trua:'m1 m11 m3 m15 m8 m2 m4',
+truac:'c7 c1 c4 c8 c1 c6 c3',
+phu:'p18 p15 p19 p15 p15 p16 p17',
+toi:'m14 m6 m10 m9 m12 m5 m16',
+toic:'c2 c5 c10 c3 c5 c7 c10'
 };
 for(const k in PLAN)PLAN[k]=PLAN[k].split(' ');
 
